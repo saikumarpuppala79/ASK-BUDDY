@@ -1,0 +1,15 @@
+langchain
+langchain-openai
+dotenv
+google-genai
+groq
+langchain-google-genai
+langchain-groq
+streamlit
+langchain-ollama
+langchain-community
+langgraph
+pypdf
+beautifulsoup4
+wikipedia
+langchain-text-splitters
